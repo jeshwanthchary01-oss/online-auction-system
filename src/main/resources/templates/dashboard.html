@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Online Auction System - Admin Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="/products">Manage Products</a></li>
+                <li><a href="/users">Manage Users</a></li>
+                <li><a href="/auctions">Manage Auctions</a></li>
+                <li><a href="/reports">View Reports</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Current Auctions</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Seller</th>
+                        <th>Current Bid</th>
+                        <th>End Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Auction data will be populated here -->
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>User Activity</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Action</th>
+                        <th>Timestamp</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- User activity data will be populated here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Online Auction System</p>
+    </footer>
+</body>
+</html>
